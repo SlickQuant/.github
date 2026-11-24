@@ -16,13 +16,13 @@ updates and integration support.
 
 ## Trading systems
 
-| Project | What it does |
-| --- | --- |
-| [slick-trader](https://github.com/SlickQuant/slick-trader) | Multi-broker trading engine with strategy plugins, position tracking, pre-trade risk checks, and a live dashboard. Premium adds CME and ICE order entry and live market data. |
-| [slick-sim](https://github.com/SlickQuant/slick-sim) | Exchange simulator with a FIFO matching engine, optional live market data, and venue-compatible APIs for testing trading clients. Premium adds live CME MDP 3.0 and ICE iMpact feeds, plus venue-native protocol simulation. |
-| [slick-orderbook](https://github.com/SlickQuant/slick-orderbook) | C++ order books for aggregated price levels and individual orders across multiple instruments. |
-| [slick-stacker](https://github.com/SlickQuant/slick-stacker) | Maintains a ladder of orders around a target quote as acknowledgements, fills, cancels, and rejects arrive. |
-| [slick-ladder](https://github.com/SlickQuant/slick-ladder) | Price ladder UI for web, WASM, and desktop, with aggregated and Market-By-Order views. |
+| Project | Latest release | What it does |
+| --- | --- | --- |
+| [slick-trader](https://github.com/SlickQuant/slick-trader) | [![Latest release of slick-trader](https://img.shields.io/github/v/release/SlickQuant/slick-trader?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-trader/releases/latest) | Multi-broker trading engine with strategy plugins, position tracking, pre-trade risk checks, and a live dashboard. Premium adds CME and ICE order entry and live market data. |
+| [slick-sim](https://github.com/SlickQuant/slick-sim) | [![Latest release of slick-sim](https://img.shields.io/github/v/release/SlickQuant/slick-sim?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-sim/releases/latest) | Exchange simulator with a FIFO matching engine, optional live market data, and venue-compatible APIs for testing trading clients. Premium adds live CME MDP 3.0 and ICE iMpact feeds, plus venue-native protocol simulation. |
+| [slick-orderbook](https://github.com/SlickQuant/slick-orderbook) | [![Latest release of slick-orderbook](https://img.shields.io/github/v/release/SlickQuant/slick-orderbook?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-orderbook/releases/latest) | C++ order books for aggregated price levels and individual orders across multiple instruments. |
+| [slick-stacker](https://github.com/SlickQuant/slick-stacker) | [![Latest release of slick-stacker](https://img.shields.io/github/v/release/SlickQuant/slick-stacker?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-stacker/releases/latest) | Maintains a ladder of orders around a target quote as acknowledgements, fills, cancels, and rejects arrive. |
+| [slick-ladder](https://github.com/SlickQuant/slick-ladder) | [![Latest release of slick-ladder](https://img.shields.io/github/v/release/SlickQuant/slick-ladder?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-ladder/releases/latest) | Price ladder UI for web, WASM, and desktop, with aggregated and Market-By-Order views. |
 
 ## Premium venues
 
@@ -61,38 +61,38 @@ Premium subscriptions are separate from open-source sponsorship.
 
 C++ clients for trading, market data, and account access.
 
-| Project | Integration |
-| --- | --- |
-| [alpaca-cpp](https://github.com/SlickQuant/alpaca-cpp) | Alpaca Trading and Market Data APIs, with streaming support. |
-| [coinbase-advanced-cpp](https://github.com/SlickQuant/coinbase-advanced-cpp) | Coinbase Advanced Trade REST and WebSocket APIs. |
-| [hyperliquid-cpp](https://github.com/SlickQuant/hyperliquid-cpp) | Hyperliquid REST and WebSocket APIs, with native EIP-712 signing. |
+| Project | Latest release | Integration |
+| --- | --- | --- |
+| [alpaca-cpp](https://github.com/SlickQuant/alpaca-cpp) | [![Latest release of alpaca-cpp](https://img.shields.io/github/v/release/SlickQuant/alpaca-cpp?sort=date&display_name=tag)](https://github.com/SlickQuant/alpaca-cpp/releases/latest) | Alpaca Trading and Market Data APIs, with streaming support. |
+| [coinbase-advanced-cpp](https://github.com/SlickQuant/coinbase-advanced-cpp) | [![Latest release of coinbase-advanced-cpp](https://img.shields.io/github/v/release/SlickQuant/coinbase-advanced-cpp?sort=date&display_name=tag)](https://github.com/SlickQuant/coinbase-advanced-cpp/releases/latest) | Coinbase Advanced Trade REST and WebSocket APIs. |
+| [hyperliquid-cpp](https://github.com/SlickQuant/hyperliquid-cpp) | [![Latest release of hyperliquid-cpp](https://img.shields.io/github/v/release/SlickQuant/hyperliquid-cpp?sort=date&display_name=tag)](https://github.com/SlickQuant/hyperliquid-cpp/releases/latest) | Hyperliquid REST and WebSocket APIs, with native EIP-712 signing. |
 
 ## Infrastructure
 
 Reusable libraries for applications where throughput, latency, and memory
 behavior matter, including applications outside trading.
 
-| Project | What it does |
-| --- | --- |
-| [slick-queue](https://github.com/SlickQuant/slick-queue) | Lock-free multi-producer, multi-consumer queues with optional shared memory. |
-| [slick-stream-buffer](https://github.com/SlickQuant/slick-stream-buffer) | Lock-free byte streams that publish message records from one producer to multiple consumers. |
-| [slick-stream-buffer-multiplexer](https://github.com/SlickQuant/slick-stream-buffer-multiplexer) | Combines multiple producer streams into one ordered stream for multiple consumers. |
-| [slick-shm](https://github.com/SlickQuant/slick-shm) | Cross-platform shared memory for C++. |
-| [slick-dynamic-buffer](https://github.com/SlickQuant/slick-dynamic-buffer) | Boost.Asio DynamicBuffer adapters for Slick buffer backends. |
-| [slick-net](https://github.com/SlickQuant/slick-net) | HTTP, HTTPS, and WebSocket clients built on Boost.Beast. |
-| [slick-socket](https://github.com/SlickQuant/slick-socket) | TCP and UDP multicast networking. |
-| [slick-object-pool](https://github.com/SlickQuant/slick-object-pool) | Lock-free object pooling for predictable allocation behavior. |
-| [slick-logger](https://github.com/SlickQuant/slick-logger) | Asynchronous logging with deferred formatting, multiple sinks, and shared-memory support. |
-| [slick-perfmon](https://github.com/SlickQuant/slick-perfmon) | Latency instrumentation with statistics and collection in a background thread or separate process. |
+| Project | Latest release | What it does |
+| --- | --- | --- |
+| [slick-queue](https://github.com/SlickQuant/slick-queue) | [![Latest release of slick-queue](https://img.shields.io/github/v/release/SlickQuant/slick-queue?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-queue/releases/latest) | Lock-free multi-producer, multi-consumer queues with optional shared memory. |
+| [slick-stream-buffer](https://github.com/SlickQuant/slick-stream-buffer) | [![Latest release of slick-stream-buffer](https://img.shields.io/github/v/release/SlickQuant/slick-stream-buffer?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-stream-buffer/releases/latest) | Lock-free byte streams that publish message records from one producer to multiple consumers. |
+| [slick-stream-buffer-multiplexer](https://github.com/SlickQuant/slick-stream-buffer-multiplexer) | [![Latest release of slick-stream-buffer-multiplexer](https://img.shields.io/github/v/release/SlickQuant/slick-stream-buffer-multiplexer?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-stream-buffer-multiplexer/releases/latest) | Combines multiple producer streams into one ordered stream for multiple consumers. |
+| [slick-shm](https://github.com/SlickQuant/slick-shm) | [![Latest release of slick-shm](https://img.shields.io/github/v/release/SlickQuant/slick-shm?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-shm/releases/latest) | Cross-platform shared memory for C++. |
+| [slick-dynamic-buffer](https://github.com/SlickQuant/slick-dynamic-buffer) | [![Latest release of slick-dynamic-buffer](https://img.shields.io/github/v/release/SlickQuant/slick-dynamic-buffer?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-dynamic-buffer/releases/latest) | Boost.Asio DynamicBuffer adapters for Slick buffer backends. |
+| [slick-net](https://github.com/SlickQuant/slick-net) | [![Latest release of slick-net](https://img.shields.io/github/v/release/SlickQuant/slick-net?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-net/releases/latest) | HTTP, HTTPS, and WebSocket clients built on Boost.Beast. |
+| [slick-socket](https://github.com/SlickQuant/slick-socket) | [![Latest release of slick-socket](https://img.shields.io/github/v/release/SlickQuant/slick-socket?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-socket/releases/latest) | TCP and UDP multicast networking. |
+| [slick-object-pool](https://github.com/SlickQuant/slick-object-pool) | [![Latest release of slick-object-pool](https://img.shields.io/github/v/release/SlickQuant/slick-object-pool?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-object-pool/releases/latest) | Lock-free object pooling for predictable allocation behavior. |
+| [slick-logger](https://github.com/SlickQuant/slick-logger) | [![Latest release of slick-logger](https://img.shields.io/github/v/release/SlickQuant/slick-logger?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-logger/releases/latest) | Asynchronous logging with deferred formatting, multiple sinks, and shared-memory support. |
+| [slick-perfmon](https://github.com/SlickQuant/slick-perfmon) | [![Latest release of slick-perfmon](https://img.shields.io/github/v/release/SlickQuant/slick-perfmon?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-perfmon/releases/latest) | Latency instrumentation with statistics and collection in a background thread or separate process. |
 
 ## Python interoperability
 
 Share queues and byte streams between Python and C++ processes through shared
 memory:
 
-- [slick-queue-py](https://github.com/SlickQuant/slick-queue-py) — multi-producer, multi-consumer queues.
-- [slick-stream-buffer-py](https://github.com/SlickQuant/slick-stream-buffer-py) — single-producer, multi-consumer byte streams.
-- [slick-stream-buffer-multiplexer-py](https://github.com/SlickQuant/slick-stream-buffer-multiplexer-py) — multiple producer streams with a shared ordering point.
+- [slick-queue-py](https://github.com/SlickQuant/slick-queue-py) [![Latest release of slick-queue-py](https://img.shields.io/github/v/release/SlickQuant/slick-queue-py?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-queue-py/releases/latest) — multi-producer, multi-consumer queues.
+- [slick-stream-buffer-py](https://github.com/SlickQuant/slick-stream-buffer-py) [![Latest release of slick-stream-buffer-py](https://img.shields.io/github/v/release/SlickQuant/slick-stream-buffer-py?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-stream-buffer-py/releases/latest) — single-producer, multi-consumer byte streams.
+- [slick-stream-buffer-multiplexer-py](https://github.com/SlickQuant/slick-stream-buffer-multiplexer-py) [![Latest release of slick-stream-buffer-multiplexer-py](https://img.shields.io/github/v/release/SlickQuant/slick-stream-buffer-multiplexer-py?sort=date&display_name=tag)](https://github.com/SlickQuant/slick-stream-buffer-multiplexer-py/releases/latest) — multiple producer streams with a shared ordering point.
 
 See each project's README for compatible versions, memory layouts, and platform
 requirements.
